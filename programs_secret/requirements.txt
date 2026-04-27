@@ -1,0 +1,3 @@
+requests>=2.32.0
+python-dotenv>=1.0.1
+backports.zoneinfo>=0.2.1; python_version < "3.9"

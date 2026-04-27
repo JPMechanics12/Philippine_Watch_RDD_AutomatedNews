@@ -1,0 +1,49 @@
+𝐀𝐋𝐀𝐌𝐈𝐍: 𝐁𝐑𝐄𝐀𝐊𝐃𝐎𝐖𝐍 𝐍𝐆 𝐈𝐍𝐘𝐎𝐍𝐆 𝐌𝐄𝐑𝐀𝐋𝐂𝐎 𝐁𝐈𝐋𝐋 — 𝐒𝐀𝐀𝐍 𝐍𝐆𝐀 𝐁𝐀 𝐍𝐀𝐏𝐔𝐏𝐔𝐍𝐓𝐀 𝐀𝐍𝐆 𝐈𝐘𝐎𝐍𝐆 𝐁𝐀𝐘𝐀𝐃? 🤔
+
+Ikaw ba ay napapakamot ng ulo kung makita mo ang iyong Meralco Bill? Hindi ka nag-iisa! Para sa kaalaman ng lahat, narito ang isa-isang paghimay sa bawat charges base sa Bill Computation Summary upang mas maintindihan natin kung ano ang binabayaran natin:
+
+1️⃣ Generation Charge (₱8,931.52)
+Ano ito: Bayad sa mga planta (coal, gas, renewable) na gumagawa ng kuryente.
+Legal Source: Itinakda ng RA 9136 (EPIRA Law) bilang "pass-through cost." Hindi ito kita ng Meralco; kinukuha lang nila ito para ibayad sa mga power suppliers.
+
+2️⃣ Transmission Charge (₱1,551.39)
+Ano ito: Bayad sa NGCP para sa paggamit ng malalaking wire at tore na nagdadala ng kuryente mula planta patungo sa distributor.
+Legal Source: Regulasyon ng Energy Regulatory Commission (ERC).
+
+3️⃣ System Loss (₱825.59)
+Ano ito: Bayad para sa kuryenteng nawawala dahil sa "technical loss" (init sa mga wire) o "non-technical loss" (tulad ng pagnanakaw ng kuryente o jumper).
+Legal Source: RA 7832. May "cap" o limitasyon ang ERC sa halagang pwedeng ipasa sa consumer.
+
+4️⃣ Distribution Charge - Meralco (₱2,920.63)
+Ano ito: Ito ang tanging bahagi na napupunta sa Meralco. Ginagamit ito sa maintenance ng mga poste, metro, transformer, at operasyon ng kumpanya.
+Legal Source: Inaprubahan ng ERC base sa Performance-Based Regulation.
+
+5️⃣ Government Taxes (₱1,694.76)
+Ano ito: Binubuo ng VAT (12%) at Local Franchise Tax. Direkta itong napupunta sa kaban ng bayan.
+Legal Source: National Internal Revenue Code at Local Government Code.
+
+6️⃣ Universal Charges (₱342.50)
+Ano ito: Para sa pagdadala ng kuryente sa mga liblib na isla (Missionary Electrification) at pangangalaga sa mga watershed (Environmental Fund).
+Legal Source: Mandato ng EPIRA Law (Section 34).
+
+7️⃣ FiT-All & GEA-All (₱253.68)
+Ano ito: Suporta para sa pagpapaunlad ng renewable energy (solar, wind, etc.) sa Pilipinas.
+Legal Source: RA 9513 (Renewable Energy Act of 2008).
+
+8️⃣ Lifeline Rate (₱10.65)
+Ano ito: Ang iyong ambag para sa discount ng mga marginalized households.
+Sino ang Kwalipikado? Ayon sa RA 11552, ang mga 4Ps beneficiaries at pamilyang certified ng DSWD/SWDO na mababa sa poverty threshold ang makakakuha ng hanggang 100% discount (kung 0-20kWh ang konsumo).
+Note: Dahil mataas ang konsumo sa bill na ito, tayo ang nag-aambag para sa kanilang discount.
+
+9️⃣ Senior Citizen Subsidy (₱0.11)
+Ano ito: Ambag para sa 5% discount ng mga senior citizen na kumokonsumo ng mas mababa sa 100kWh.
+Legal Source: RA 9994 (Expanded Senior Citizens Act).
+
+🔟 Other Charges (₱205.37)
+Ano ito: Iba pang adjustments o admin charges na aprubado ng ERC.
+
+💡 Mabilis na Tip: Ang pag-unawa sa ating bill ay unang hakbang sa matalinong pagkonsumo ng kuryente. Laging tingnan ang "Generation Charge" dahil ito ang madalas gumalaw buwan-buwan.
+
+PHILIPPINES WATCH 
+ABRIL 27, 2026
+#MeralcoBill  #energyliteracy  #ConsumerRights #ElectricBill

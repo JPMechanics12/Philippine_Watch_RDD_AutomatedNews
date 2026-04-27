@@ -1,0 +1,10 @@
+name: pw-news-voiceover
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - ffmpeg
+  - pip
+  - pip:
+      - edge-tts
+      - deep-translator
